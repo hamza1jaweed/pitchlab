@@ -174,3 +174,7 @@ frontend/
 e2e/                       Playwright tests
 scripts/dev.mjs            Starts both servers
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
