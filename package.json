@@ -1,0 +1,12 @@
+{
+  "name": "pitchlab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Football tactical board, pass-network analyzer and Expected Threat simulator.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test:api": "cd backend && python -m pytest -q",
+    "test:e2e": "cd e2e && npm test"
+  }
+}

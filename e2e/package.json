@@ -1,0 +1,12 @@
+{
+  "name": "pitchlab-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node ./node_modules/@playwright/test/cli.js test",
+    "install-browser": "node ./node_modules/@playwright/test/cli.js install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
